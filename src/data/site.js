@@ -45,9 +45,9 @@ export const cta = {
   to: "/book-a-call",
 };
 
-/** Entire theme is light, except where videos/pics are showcased (case studies). */
+/** Entire theme is light, except where videos/pics are showcased (case studies) and the cinematic hero. */
 export const pageThemes = {
-  "/": "light",
+  "/": "dark",
   "/services": "light",
   "/case-studies": "dark",
   "/contact": "light",

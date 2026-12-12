@@ -23,8 +23,10 @@ export default function Layout() {
       </a>
       <IntroReel />
       <Navbar />
-      {/* Spacer to offset fixed navbar height so content isn't hidden behind it */}
-      <div className="h-[52px] shrink-0" aria-hidden="true" />
+      {/* Spacer to offset fixed navbar height on inner pages so content isn't hidden behind it */}
+      {location.pathname !== "/" ? (
+        <div className="h-[52px] shrink-0" aria-hidden="true" />
+      ) : null}
       <PageTransition />
       <main
         id="main-content"
